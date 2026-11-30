@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the single-page catalogue at `/` with section anchors; this preserves the requested one-page browsing flow.
+- Keep contact links and catalogue data in a browser-safe module; a single source keeps telephone actions and product selections consistent.
+- Send enquiry forms through a user-confirmed WhatsApp link rather than claiming server delivery; no backend service is connected.
+- Use CSS/SVG honeycomb geometry with Framer Motion and reduced-motion support; the requested interactive header must remain usable on mobile.
